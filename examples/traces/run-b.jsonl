@@ -1,0 +1,6 @@
+{"step_id": "s1", "ts": "2026-12-02T10:00:00Z", "modality": "text", "kind": "fetch", "ref": "", "note": "Fetched the paper but the log path was not recorded"}
+{"step_id": "s1", "ts": "2026-12-02T10:01:00Z", "modality": "text", "kind": "draft", "ref": "logs/draft.log", "note": "Draft written from memory, needs a check"}
+{"step_id": "s2", "ts": "2026-12-02T10:03:00Z", "modality": "text", "kind": "reject", "ref": "logs/reject.log", "note": "Human rejected the draft: one figure unverified"}
+{"step_id": "s2", "ts": "2026-12-02T10:04:00Z", "modality": "text", "kind": "refine", "ref": "logs/refine.log", "note": "Figure re-checked against the paper, draft fixed"}
+{"step_id": "s2", "ts": "2026-12-02T10:05:00Z", "modality": "text", "kind": "approve", "ref": "logs/approve.log", "note": "Human approved the fixed draft"}
+{"step_id": "s3", "ts": "2026-12-02T10:06:00Z", "modality": "text", "kind": "send", "ref": "logs/send.log", "note": "Sent to the reading-group list, proven by text only"}

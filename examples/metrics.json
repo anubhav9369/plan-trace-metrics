@@ -1,0 +1,88 @@
+{
+  "traces": 2,
+  "steps": 6,
+  "events": 13,
+  "total_span_seconds": 750.0,
+  "mean_span_seconds": 375.0,
+  "median_span_seconds": 375.0,
+  "decisions": {
+    "approve": 2,
+    "reject": 1,
+    "refine": 1,
+    "total": 4
+  },
+  "approval_rate_pct": 50.0,
+  "rejection_rate_pct": 25.0,
+  "refine_rate_pct": 25.0,
+  "irreversible_steps": 2,
+  "irreversible_two_modality": 1,
+  "irreversible_coverage_pct": 50.0,
+  "missing_refs": 1,
+  "kind_counts": {
+    "approve": 2,
+    "draft": 2,
+    "fetch": 2,
+    "refine": 1,
+    "reject": 1,
+    "screenshot": 1,
+    "send": 2,
+    "voice-note": 2
+  },
+  "modality_counts": {
+    "audio": 2,
+    "image": 1,
+    "text": 10
+  },
+  "warnings": [
+    {
+      "trace": "run-b.jsonl",
+      "type": "missing-evidence-ref",
+      "detail": "1 event(s) with no evidence ref"
+    },
+    {
+      "trace": "run-b.jsonl",
+      "type": "single-modality-irreversible",
+      "detail": "1 irreversible step(s) proven by one modality only"
+    }
+  ],
+  "per_trace": [
+    {
+      "trace": "run-a.jsonl",
+      "steps": 3,
+      "events": 7,
+      "span_seconds": 390.0,
+      "decisions": {
+        "approve": 1,
+        "reject": 0,
+        "refine": 0
+      },
+      "decision_total": 1,
+      "irreversible_steps": 1,
+      "irreversible_two_modality": 1,
+      "missing_refs": 0,
+      "modalities": [
+        "audio",
+        "image",
+        "text"
+      ]
+    },
+    {
+      "trace": "run-b.jsonl",
+      "steps": 3,
+      "events": 6,
+      "span_seconds": 360.0,
+      "decisions": {
+        "approve": 1,
+        "reject": 1,
+        "refine": 1
+      },
+      "decision_total": 3,
+      "irreversible_steps": 1,
+      "irreversible_two_modality": 0,
+      "missing_refs": 1,
+      "modalities": [
+        "text"
+      ]
+    }
+  ]
+}

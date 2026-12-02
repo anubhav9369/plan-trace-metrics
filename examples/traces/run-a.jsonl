@@ -1,0 +1,7 @@
+{"step_id": "s1", "ts": "2026-12-02T09:00:00Z", "modality": "text", "kind": "fetch", "ref": "logs/fetch.log", "note": "Fetched the morning paper, final version"}
+{"step_id": "s1", "ts": "2026-12-02T09:01:00Z", "modality": "image", "kind": "screenshot", "ref": "shots/paper.png", "note": "Paper page showing the final version stamp"}
+{"step_id": "s2", "ts": "2026-12-02T09:02:30Z", "modality": "text", "kind": "draft", "ref": "logs/draft.log", "note": "One-page brief drafted, 380 words"}
+{"step_id": "s2", "ts": "2026-12-02T09:04:00Z", "modality": "audio", "kind": "voice-note", "ref": "audio/review.m4a", "note": "Spoken review: numbers match the paper"}
+{"step_id": "s2", "ts": "2026-12-02T09:05:00Z", "modality": "text", "kind": "approve", "ref": "logs/approve.log", "note": "Human approved the brief for sending"}
+{"step_id": "s3", "ts": "2026-12-02T09:06:00Z", "modality": "text", "kind": "send", "ref": "logs/send.log", "note": "Sent to the reading-group list"}
+{"step_id": "s3", "ts": "2026-12-02T09:06:30Z", "modality": "audio", "kind": "voice-note", "ref": "audio/sent.m4a", "note": "Spoken confirmation the send went out"}
